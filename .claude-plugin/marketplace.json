@@ -1,0 +1,26 @@
+{
+  "name": "aeo-optima",
+  "owner": {
+    "name": "TechShu",
+    "url": "https://github.com/teachskillofskills-ai"
+  },
+  "metadata": {
+    "description": "AEO Optima plugins — Answer Engine Optimization tooling for AI coding agents.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "aeo-optima",
+      "source": "./plugins/aeo-optima",
+      "description": "Track and grow your brand's visibility in AI answers (ChatGPT, Claude, Gemini, Perplexity, Google AI Overview). Connects to your AEO Optima account over MCP with OAuth; includes a workflow skill for the common AEO jobs.",
+      "author": {
+        "name": "TechShu",
+        "url": "https://github.com/teachskillofskills-ai"
+      },
+      "homepage": "https://aeo.techshu.ai/docs",
+      "license": "MIT",
+      "keywords": ["aeo", "geo", "ai-visibility", "mcp", "analytics"],
+      "category": "analytics"
+    }
+  ]
+}

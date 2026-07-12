@@ -1,0 +1,38 @@
+{
+  "name": "aeo-optima",
+  "version": "1.0.0",
+  "description": "Answer Engine Optimization: track and grow your brand's visibility in AI answers (ChatGPT, Claude, Gemini, Perplexity, Google AI Overview) from Codex.",
+  "author": {
+    "name": "TechShu",
+    "url": "https://github.com/teachskillofskills-ai"
+  },
+  "homepage": "https://aeo.techshu.ai/docs",
+  "repository": "https://github.com/teachskillofskills-ai/aeo-optima-codex-plugin",
+  "license": "MIT",
+  "keywords": ["aeo", "geo", "answer-engine-optimization", "ai-visibility", "share-of-model", "brand-monitoring", "mcp", "analytics"],
+  "skills": "./skills/",
+  "mcpServers": {
+    "aeo-optima": {
+      "type": "http",
+      "url": "https://aeo-optima-mcp.onrender.com/mcp",
+      "auth": "oauth"
+    }
+  },
+  "interface": {
+    "displayName": "AEO Optima",
+    "shortDescription": "AI answer visibility analytics (AEO/GEO)",
+    "longDescription": "AEO Optima tracks how your brand appears in AI-generated answers across ChatGPT, Claude, Gemini, Perplexity, DeepSeek and Google's AI surfaces. From Codex you can check Share of Model, capture fresh answer snapshots, derive the filtration criteria each engine uses in your category, find sources that cite competitors but not you, run GEO audits, and generate board-ready reports — or onboard a brand end-to-end conversationally. Connects to your AEO Optima account via OAuth; every tool respects your plan, role, and project permissions.",
+    "developerName": "TechShu",
+    "category": "Analytics",
+    "capabilities": ["Interactive", "Write"],
+    "websiteURL": "https://aeo.techshu.ai",
+    "privacyPolicyURL": "https://aeo.techshu.ai/privacy",
+    "termsOfServiceURL": "https://aeo.techshu.ai/terms",
+    "defaultPrompt": [
+      "How visible is my brand in AI answers?",
+      "What criteria do AI engines use in my category?",
+      "Where are competitors cited but not us?"
+    ],
+    "brandColor": "#c4ef39"
+  }
+}
